@@ -1,5 +1,11 @@
 ## Ajuste de Ari — pelo negro con menos volumen
 
+### Corrección final de la frente
+
+Se bajó moderadamente la línea frontal del pelo para cubrir más la frente, conservando el color negro, los rulos sueltos y el volumen reducido. Herramienta: `image_gen`. Archivo final: `assets/avatars/ari-metzie.png`.
+
+Use case: precise-object-edit. Make one small localized correction to this approved anime portrait of Ari and Metzíe. The exposed forehead is too tall. LOWER Ari's frontal hairline modestly, by approximately 40 pixels in this 1254px square image (about 18% of the currently exposed forehead height), and soften the overly deep temple recesses slightly. Add a few natural loose black curls along that lower hairline so more of the upper forehead is covered. IMPORTANT: preserve the current relatively sparse hair density, loose slightly messy curls, BLACK hair color and overall low volume. Do not restore a thick bushy hairstyle, do not add a straight fringe, and do not change the top outer hair silhouette. Keep the entire face geometry, eyebrows, eyes, smile, piercing, beard, skin, head size, pose, shirt, dog Metzíe, background, color palette, illustration style and framing identical. Only adjust the hairline and the immediately adjoining forehead area. Same square dimensions. No text or watermark.
+
 ### Revisión con la nueva foto IMG_4582.HEIC
 
 La versión final incorpora la nueva referencia para la línea del pelo, las entradas y la densidad de los rulos. Se generó con `image_gen` y reemplaza `assets/avatars/ari-metzie.png`.
