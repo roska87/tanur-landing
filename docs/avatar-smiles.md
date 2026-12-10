@@ -1,0 +1,11 @@
+# Sonrisas y proporciones de los avatares
+
+Ediciones realizadas con la herramienta integrada `image_gen`. Archivos finales: `assets/avatars/ari-metzie.png` y `assets/avatars/paul-max.png`. Estos prompts complementan y sustituyen las indicaciones previas sobre expresión y proporción de los ojos.
+
+## Ari y Metzíe
+
+Use case: precise-object-edit. Image 1 is the approved Tanur anime portrait of Ari and his dog Metzíe. Image 2 is the real photo ONLY as guidance for natural eye proportions. Make two delicate localized changes to image 1: (1) Give Ari a warm, modest smile revealing just a little of the upper teeth, lips gently parted, no wide grin, no open laughing mouth, natural slight cheek lift. (2) Refine eye proportions toward the real photo: subtly reduce the illustrated eye opening and iris size approximately 5-8%, preserving eye centers, spacing, color, gaze and natural asymmetry; do not make them tiny, sleepy or heavily squinted. The user loves this avatar, so preserve facial identity and all other features. STRICT INVARIANTS: keep the eyebrow piercing on anatomical RIGHT eyebrow (LEFT side of image), the small SILVER hoop earring on anatomical LEFT ear (RIGHT side of image), same hairline and modest sparse loose BLACK curls, same beard, nose, face shape, outfit, dog markings and happy expression, background, warm ivory/charcoal/terracotta palette, anime editorial illustration style, framing and square dimensions. Change only eyes and human smile. No text or watermark.
+
+## Paul y Max
+
+Use case: precise-object-edit. Edit this approved Tanur anime portrait of Paul with his golden retriever Max. Change ONLY Paul's facial expression to a friendly natural modest smile showing a little of his upper teeth. Gently part the lips, raise mouth corners slightly and allow a subtle natural cheek lift. Not a broad exaggerated grin or open laughing mouth. Preserve exactly Paul's distinctive face shape, nose, blue-grey eyes, thick swept back salt-and-pepper hair, short full beard, adult age, pose, charcoal blazer and shirt. Keep Max completely unchanged, including his calm expression, pale muzzle and fluffy golden coat. Preserve the composition, ivory background, warm Tanur palette, anime editorial linework and shading, square dimensions. No other edits, no text or watermark.
