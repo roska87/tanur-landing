@@ -14,15 +14,18 @@ Luego visitar <http://localhost:8000>. No requiere instalación de dependencias 
 
 ## Origen
 
-Importado el 10 de diciembre de 2026 desde `Tanur_landing.html`, compartido por WhatsApp y proporcionado desde Descargas. El contenido original se conserva sin cambios en `index.html`.
+Importado el 10 de diciembre de 2026 desde `Tanur_landing.html`, compartido por WhatsApp y proporcionado desde Descargas. La importación original está en el commit `742e26a`. Posteriormente se incorporaron los avatares del equipo y sus mascotas en `index.html`.
 
 SHA-256 del archivo original: `bf24bc6d0a71d23ec3a7d19cba2e66a03b253095763aaaaaee8ce452bfb8f481`.
 
-El HTML incluye estilos e imágenes; las tipografías Inter y Lora se cargan desde Google Fonts, con fuentes de respaldo locales.
+El HTML incluye los estilos; los tres avatares se encuentran en `assets/avatars/`. Para compartir o desplegar la página hay que incluir esa carpeta junto a `index.html`. Las tipografías Inter y Lora se cargan desde Google Fonts, con fuentes de respaldo locales.
+
+## Avatares
+
+Retratos de Nicolás con Kairos, Ari con Metzíe y Paul con Max, generados con la herramienta integrada de imágenes a partir de las fotografías proporcionadas. Comparten un estilo anime editorial y la paleta cálida de Tanur. Los prompts están documentados en [docs/avatar-prompts.md](docs/avatar-prompts.md).
 
 ## Pendientes del archivo recibido
 
 - Completar los tres enlaces de LinkedIn, actualmente `#`.
-- Sustituir los retratos reservados por los avatares definitivos.
 
 El contacto utiliza `mailto:hola@tanur.uy`. Este repositorio conserva la landing; no incluye un despliegue público.
