@@ -2,6 +2,10 @@
 
 Landing page de Tanur: procesos y tecnología para empresas.
 
+## Publicación
+
+La landing está publicada en <https://roska87.github.io/tanur-landing/>. GitHub Pages publica automáticamente la raíz de la rama `main` después de cada push. El archivo `.nojekyll` indica que se sirve como sitio estático, sin procesamiento de Jekyll.
+
 ## Vista local
 
 Abrir `index.html` en un navegador o servir esta carpeta:
@@ -28,4 +32,4 @@ Retratos de Nicolás con Kairos, Ari con Metzíe y Paul con Max, generados con l
 
 - Completar los tres enlaces de LinkedIn, actualmente `#`.
 
-El contacto utiliza `mailto:hola@tanur.uy`. Este repositorio conserva la landing; no incluye un despliegue público.
+El contacto utiliza `mailto:hola@tanur.uy`.
